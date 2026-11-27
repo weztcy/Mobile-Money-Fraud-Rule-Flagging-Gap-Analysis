@@ -1,0 +1,152 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "452d46994fb241638207",
+  "position": {
+    "x": 1268,
+    "y": 926,
+    "z": 18000,
+    "height": 142,
+    "width": 634,
+    "tabOrder": 18000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Konteks Data, Definisi & Batasan",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "10.5pt",
+                      "color": "#10B981",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Cakupan: 6.362.620 transaksi lintas 743 step jam (31 hari simulasi; 0 nilai kosong & 0 duplikat). Nilai fraud tercatat 12,06 Miliar (1,05% dari total volume 1.144,39 Miliar).",
+                    "textStyle": {
+                      "fontSize": "8.5pt",
+                      "color": "#CBD5E1",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Definisi: isFraud menandai transaksi penipuan terkonfirmasi; isFlaggedFraud menandai aturan ambang TRANSFER >200K (hanya 16 kasus aktif, disertai 16 CASH_OUT nominal 0,0 berpasangan).",
+                    "textStyle": {
+                      "fontSize": "8.5pt",
+                      "color": "#CBD5E1",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Batasan: Asosiasi bersifat deskriptif (non-kausal); data simulasi tanpa tanggal kalender maupun unit mata uang eksplisit; saldo merchant (M...) tercatat 0,0.",
+                    "textStyle": {
+                      "fontSize": "8.5pt",
+                      "color": "#94A3B8",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#111827'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1E293B'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

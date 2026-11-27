@@ -1,0 +1,179 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "faf32c5d25b444eb9f39",
+  "position": {
+    "x": 18,
+    "y": 926,
+    "z": 17000,
+    "height": 142,
+    "width": 1236,
+    "tabOrder": 17000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Temuan Utama & Rekomendasi Strategis",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "10.5pt",
+                      "color": "#38BDF8",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Celah Recall 99,81%: ",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "9pt",
+                      "color": "#F8FAFC",
+                      "fontFamily": "Segoe UI"
+                    }
+                  },
+                  {
+                    "value": "Aturan isFlaggedFraud hanya menangkap 16 dari 8.213 kasus fraud (recall 0,19%; 0,65% nilai fraud) dan 100% fraud terpusat di kanal TRANSFER (4.097) & CASH_OUT (4.116).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#CBD5E1",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Pola Pengurasan Saldo & Jam Sepi: ",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "9pt",
+                      "color": "#F8FAFC",
+                      "fontFamily": "Segoe UI"
+                    }
+                  },
+                  {
+                    "value": "Sebanyak 97,55% kasus fraud (8.012 kasus) mengosongkan saldo awal; tingkat fraud melonjak menjadi 4,62% pada jam 00–05 (puncak 22,08% di jam 03:00) dan 86,76% nilai fraud ada di tier 1M–10M.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#CBD5E1",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Rekomendasi Aturan Multi-Sinyal: ",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "9pt",
+                      "color": "#F8FAFC",
+                      "fontFamily": "Segoe UI"
+                    }
+                  },
+                  {
+                    "value": "Terapkan penyaringan rasio pengurasan saldo penuh (oldbalanceOrg == amount pada TRANSFER & CASH_OUT) serta pengawasan khusus jam dini hari—meningkatkan recall menjadi 97,50% (8.008 kasus).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#CBD5E1",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#111827'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1E293B'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,724 @@
+{
+  "zero_amount_total": 16,
+  "zero_amount_fraud": 16,
+  "zero_amount_fraud_details": [
+    {
+      "step": 212,
+      "type": "CASH_OUT",
+      "nameOrig": "C1510987794",
+      "oldbalanceOrg": 0.0,
+      "nameDest": "C1696624817",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 250,
+      "type": "CASH_OUT",
+      "nameOrig": "C521393327",
+      "oldbalanceOrg": 0.0,
+      "nameDest": "C480398193",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 279,
+      "type": "CASH_OUT",
+      "nameOrig": "C539112012",
+      "oldbalanceOrg": 0.0,
+      "nameDest": "C1106468520",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 387,
+      "type": "CASH_OUT",
+      "nameOrig": "C1294472700",
+      "oldbalanceOrg": 0.0,
+      "nameDest": "C1325541393",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 425,
+      "type": "CASH_OUT",
+      "nameOrig": "C832555372",
+      "oldbalanceOrg": 0.0,
+      "nameDest": "C1462759334",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 425,
+      "type": "CASH_OUT",
+      "nameOrig": "C69493310",
+      "oldbalanceOrg": 0.0,
+      "nameDest": "C719711728",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 554,
+      "type": "CASH_OUT",
+      "nameOrig": "C10965156",
+      "oldbalanceOrg": 0.0,
+      "nameDest": "C1493336195",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 586,
+      "type": "CASH_OUT",
+      "nameOrig": "C1303719003",
+      "oldbalanceOrg": 0.0,
+      "nameDest": "C900608348",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 617,
+      "type": "CASH_OUT",
+      "nameOrig": "C1971175979",
+      "oldbalanceOrg": 0.0,
+      "nameDest": "C1352345416",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 646,
+      "type": "CASH_OUT",
+      "nameOrig": "C2060908932",
+      "oldbalanceOrg": 0.0,
+      "nameDest": "C1587892888",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 646,
+      "type": "CASH_OUT",
+      "nameOrig": "C1997645312",
+      "oldbalanceOrg": 0.0,
+      "nameDest": "C601248796",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 671,
+      "type": "CASH_OUT",
+      "nameOrig": "C1960007029",
+      "oldbalanceOrg": 0.0,
+      "nameDest": "C459118517",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 702,
+      "type": "CASH_OUT",
+      "nameOrig": "C1461113533",
+      "oldbalanceOrg": 0.0,
+      "nameDest": "C1382150537",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 730,
+      "type": "CASH_OUT",
+      "nameOrig": "C729003789",
+      "oldbalanceOrg": 0.0,
+      "nameDest": "C1388096959",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 730,
+      "type": "CASH_OUT",
+      "nameOrig": "C2088151490",
+      "oldbalanceOrg": 0.0,
+      "nameDest": "C1156763710",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 741,
+      "type": "CASH_OUT",
+      "nameOrig": "C312737633",
+      "oldbalanceOrg": 0.0,
+      "nameDest": "C1400061387",
+      "isFlaggedFraud": 0
+    }
+  ],
+  "tier_summary": [
+    {
+      "amount_tier": "1. <= 10K",
+      "tx_count": 1286091,
+      "tx_share_pct": 20.2132,
+      "total_amount": 6046270359.63,
+      "fraud_count": 278,
+      "fraud_rate_pct": 0.0216,
+      "fraud_amount": 1201826.3599999999,
+      "fraud_amount_share_pct": 0.01,
+      "flagged_count": 0,
+      "flagged_recall_pct": 0.0
+    },
+    {
+      "amount_tier": "2. 10K - 100K",
+      "tx_count": 2239207,
+      "tx_share_pct": 35.1932,
+      "total_amount": 89466445995.97,
+      "fraud_count": 1429,
+      "fraud_rate_pct": 0.0638,
+      "fraud_amount": 71818225.73,
+      "fraud_amount_share_pct": 0.5957,
+      "flagged_count": 0,
+      "flagged_recall_pct": 0.0
+    },
+    {
+      "amount_tier": "3. 100K - 200K",
+      "tx_count": 1163752,
+      "tx_share_pct": 18.2905,
+      "total_amount": 171499036462.95,
+      "fraud_count": 1035,
+      "fraud_rate_pct": 0.0889,
+      "fraud_amount": 149852781.58999997,
+      "fraud_amount_share_pct": 1.2429,
+      "flagged_count": 0,
+      "flagged_recall_pct": 0.0
+    },
+    {
+      "amount_tier": "4. 200K - 1M",
+      "tx_count": 1542944,
+      "tx_share_pct": 24.2501,
+      "total_amount": 543617666140.81,
+      "fraud_count": 2765,
+      "fraud_rate_pct": 0.1792,
+      "fraud_amount": 1372820285.21,
+      "fraud_amount_share_pct": 11.3866,
+      "flagged_count": 3,
+      "flagged_recall_pct": 0.1085
+    },
+    {
+      "amount_tier": "5. 1M - 10M",
+      "tx_count": 128183,
+      "tx_share_pct": 2.0146,
+      "total_amount": 285626603423.81,
+      "fraud_count": 2706,
+      "fraud_rate_pct": 2.111,
+      "fraud_amount": 10460722308.95,
+      "fraud_amount_share_pct": 86.7648,
+      "flagged_count": 13,
+      "flagged_recall_pct": 0.4804
+    },
+    {
+      "amount_tier": "6. > 10M",
+      "tx_count": 2443,
+      "tx_share_pct": 0.0384,
+      "total_amount": 48136922376.600006,
+      "fraud_count": 0,
+      "fraud_rate_pct": 0.0,
+      "fraud_amount": 0.0,
+      "fraud_amount_share_pct": 0.0,
+      "flagged_count": 0,
+      "flagged_recall_pct": 0.0
+    }
+  ],
+  "period_summary": [
+    {
+      "time_period": "Dini Hari (00-05)",
+      "tx_count": 44438,
+      "tx_share_pct": 0.6984,
+      "total_amount": 7496511796.6,
+      "fraud_count": 2054,
+      "fraud_rate_pct": 4.6222,
+      "fraud_amount": 2984917336.8500004,
+      "flagged_count": 3
+    },
+    {
+      "time_period": "Malam (18-23)",
+      "tx_count": 1856747,
+      "tx_share_pct": 29.1821,
+      "total_amount": 258993125887.55002,
+      "fraud_count": 2003,
+      "fraud_rate_pct": 0.1079,
+      "fraud_amount": 3081986363.2799997,
+      "flagged_count": 5
+    },
+    {
+      "time_period": "Pagi (06-11)",
+      "tx_count": 1674560,
+      "tx_share_pct": 26.3187,
+      "total_amount": 336275125319.06,
+      "fraud_count": 2075,
+      "fraud_rate_pct": 0.1239,
+      "fraud_amount": 2873590034.5200005,
+      "flagged_count": 4
+    },
+    {
+      "time_period": "Siang-Sore (12-17)",
+      "tx_count": 2786875,
+      "tx_share_pct": 43.8007,
+      "total_amount": 541628181756.56,
+      "fraud_count": 2081,
+      "fraud_rate_pct": 0.0747,
+      "fraud_amount": 3115921693.1899996,
+      "flagged_count": 4
+    }
+  ],
+  "statistical_tests": {
+    "mann_whitney_amount_eligible": {
+      "u_stat": 15502887890.0,
+      "p_value": 0.0,
+      "fraud_median": 441423.44,
+      "legit_median": 171034.46000000002
+    },
+    "chi2_channel_transfer_vs_cashout": {
+      "chi2": 4978.64322806122,
+      "p_value": 0.0,
+      "dof": 1,
+      "transfer_fraud_rate_pct": 0.7688,
+      "cashout_fraud_rate_pct": 0.184
+    },
+    "chi2_account_drain_eligible": {
+      "chi2": 10048.712824624752,
+      "p_value": 0.0,
+      "dof": 1,
+      "fraud_drain_pct": 97.5527,
+      "legit_drain_pct": 42.7219
+    },
+    "chi2_offpeak_vs_peak_all": {
+      "chi2": 78303.61395400375,
+      "p_value": 0.0,
+      "dof": 1,
+      "offpeak_tx": 53426,
+      "offpeak_fraud": 2382,
+      "offpeak_fraud_rate_pct": 4.4585,
+      "peak_tx": 6309194,
+      "peak_fraud": 5831,
+      "peak_fraud_rate_pct": 0.0924
+    }
+  },
+  "correlations_eligible": {
+    "amount": {
+      "pearson_r": 0.07066,
+      "p_value": 0.0
+    },
+    "oldbalanceOrg": {
+      "pearson_r": 0.347582,
+      "p_value": 0.0
+    },
+    "newbalanceOrig": {
+      "pearson_r": 0.063557,
+      "p_value": 0.0
+    },
+    "oldbalanceDest": {
+      "pearson_r": -0.01496,
+      "p_value": 7.0914662927267805e-137
+    },
+    "newbalanceDest": {
+      "pearson_r": -0.008978,
+      "p_value": 1.7248572406221409e-50
+    },
+    "is_account_drain": {
+      "pearson_r": 0.060233,
+      "p_value": 0.0
+    },
+    "is_gt_200k": {
+      "pearson_r": 0.025738,
+      "p_value": 0.0
+    },
+    "hour_of_day": {
+      "pearson_r": -0.042896,
+      "p_value": 0.0
+    }
+  },
+  "rule_scenarios": [
+    {
+      "rule_name": "Existing Rule (isFlaggedFraud)",
+      "flagged_total": 16,
+      "tp": 16,
+      "fp": 0,
+      "fn": 8197,
+      "precision_pct": 100.0,
+      "recall_pct": 0.1948,
+      "fraud_amount_captured": 77785563.69,
+      "fraud_amount_captured_pct": 0.6452
+    },
+    {
+      "rule_name": "Threshold Rule (TRANSFER > 200K)",
+      "flagged_total": 409110,
+      "tp": 2740,
+      "fp": 406370,
+      "fn": 5473,
+      "precision_pct": 0.6697,
+      "recall_pct": 33.3617,
+      "fraud_amount_captured": 5956333249.86,
+      "fraud_amount_captured_pct": 49.4038
+    },
+    {
+      "rule_name": "Account Drain (TRANSFER/CASH_OUT, newOrig=0)",
+      "flagged_total": 1188074,
+      "tp": 8012,
+      "fp": 1180062,
+      "fn": 201,
+      "precision_pct": 0.6744,
+      "recall_pct": 97.5527,
+      "fraud_amount_captured": 10548058277.45,
+      "fraud_amount_captured_pct": 87.4892
+    },
+    {
+      "rule_name": "Exact Full-Balance Drain (oldOrig == amount)",
+      "flagged_total": 8008,
+      "tp": 8008,
+      "fp": 0,
+      "fn": 205,
+      "precision_pct": 100.0,
+      "recall_pct": 97.504,
+      "fraud_amount_captured": 10547398416.82,
+      "fraud_amount_captured_pct": 87.4837
+    },
+    {
+      "rule_name": "Exact Full-Balance Drain & > 200K",
+      "flagged_total": 5296,
+      "tp": 5296,
+      "fp": 0,
+      "fn": 2917,
+      "precision_pct": 100.0,
+      "recall_pct": 64.4831,
+      "fraud_amount_captured": 10325884938.420002,
+      "fraud_amount_captured_pct": 85.6464
+    }
+  ],
+  "repeat_fraud_dest_accounts": 44,
+  "max_fraud_dest_hits": 2,
+  "top_10_fraud_cases": [
+    {
+      "step": 4,
+      "day": 1,
+      "hour_of_day": 3,
+      "type": "TRANSFER",
+      "amount": 10000000.0,
+      "nameOrig": "C7162498",
+      "oldbalanceOrg": 12930418.44,
+      "newbalanceOrig": 2930418.44,
+      "nameDest": "C945327594",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 4,
+      "day": 1,
+      "hour_of_day": 3,
+      "type": "CASH_OUT",
+      "amount": 10000000.0,
+      "nameOrig": "C351297720",
+      "oldbalanceOrg": 10000000.0,
+      "newbalanceOrig": 0.0,
+      "nameDest": "C766681183",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 19,
+      "day": 1,
+      "hour_of_day": 18,
+      "type": "TRANSFER",
+      "amount": 10000000.0,
+      "nameOrig": "C416779475",
+      "oldbalanceOrg": 11861008.32,
+      "newbalanceOrig": 1861008.32,
+      "nameDest": "C380259496",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 19,
+      "day": 1,
+      "hour_of_day": 18,
+      "type": "CASH_OUT",
+      "amount": 10000000.0,
+      "nameOrig": "C2050703310",
+      "oldbalanceOrg": 10000000.0,
+      "newbalanceOrig": 0.0,
+      "nameDest": "C1622860679",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 33,
+      "day": 2,
+      "hour_of_day": 8,
+      "type": "TRANSFER",
+      "amount": 10000000.0,
+      "nameOrig": "C1439740840",
+      "oldbalanceOrg": 19887819.06,
+      "newbalanceOrig": 9887819.06,
+      "nameDest": "C875288652",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 33,
+      "day": 2,
+      "hour_of_day": 8,
+      "type": "CASH_OUT",
+      "amount": 10000000.0,
+      "nameOrig": "C29118015",
+      "oldbalanceOrg": 10000000.0,
+      "newbalanceOrig": 0.0,
+      "nameDest": "C1379703840",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 72,
+      "day": 3,
+      "hour_of_day": 23,
+      "type": "TRANSFER",
+      "amount": 10000000.0,
+      "nameOrig": "C53057884",
+      "oldbalanceOrg": 18594065.09,
+      "newbalanceOrig": 8594065.09,
+      "nameDest": "C588547519",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 72,
+      "day": 3,
+      "hour_of_day": 23,
+      "type": "CASH_OUT",
+      "amount": 10000000.0,
+      "nameOrig": "C1438388258",
+      "oldbalanceOrg": 10000000.0,
+      "newbalanceOrig": 0.0,
+      "nameDest": "C1089455271",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 82,
+      "day": 4,
+      "hour_of_day": 9,
+      "type": "TRANSFER",
+      "amount": 10000000.0,
+      "nameOrig": "C1237313447",
+      "oldbalanceOrg": 10987591.59,
+      "newbalanceOrig": 987591.59,
+      "nameDest": "C1468356154",
+      "isFlaggedFraud": 0
+    },
+    {
+      "step": 82,
+      "day": 4,
+      "hour_of_day": 9,
+      "type": "CASH_OUT",
+      "amount": 10000000.0,
+      "nameOrig": "C1079335762",
+      "oldbalanceOrg": 10000000.0,
+      "newbalanceOrig": 0.0,
+      "nameDest": "C615227407",
+      "isFlaggedFraud": 0
+    }
+  ],
+  "flagged_16_cases": [
+    {
+      "step": 425,
+      "day": 18,
+      "hour_of_day": 16,
+      "type": "TRANSFER",
+      "amount": 10000000.0,
+      "nameOrig": "C689608084",
+      "oldbalanceOrg": 19585040.37,
+      "newbalanceOrig": 19585040.37,
+      "nameDest": "C1392803603",
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0,
+      "isFraud": 1
+    },
+    {
+      "step": 646,
+      "day": 27,
+      "hour_of_day": 21,
+      "type": "TRANSFER",
+      "amount": 10000000.0,
+      "nameOrig": "C19004745",
+      "oldbalanceOrg": 10399045.08,
+      "newbalanceOrig": 10399045.08,
+      "nameDest": "C1806199534",
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0,
+      "isFraud": 1
+    },
+    {
+      "step": 730,
+      "day": 31,
+      "hour_of_day": 9,
+      "type": "TRANSFER",
+      "amount": 10000000.0,
+      "nameOrig": "C2140038573",
+      "oldbalanceOrg": 17316255.05,
+      "newbalanceOrig": 17316255.05,
+      "nameDest": "C1395467927",
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0,
+      "isFraud": 1
+    },
+    {
+      "step": 425,
+      "day": 18,
+      "hour_of_day": 16,
+      "type": "TRANSFER",
+      "amount": 9585040.37,
+      "nameOrig": "C452586515",
+      "oldbalanceOrg": 19585040.37,
+      "newbalanceOrig": 19585040.37,
+      "nameDest": "C1109166882",
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0,
+      "isFraud": 1
+    },
+    {
+      "step": 730,
+      "day": 31,
+      "hour_of_day": 9,
+      "type": "TRANSFER",
+      "amount": 7316255.05,
+      "nameOrig": "C1869569059",
+      "oldbalanceOrg": 17316255.05,
+      "newbalanceOrig": 17316255.05,
+      "nameDest": "C1861208726",
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0,
+      "isFraud": 1
+    },
+    {
+      "step": 741,
+      "day": 31,
+      "hour_of_day": 20,
+      "type": "TRANSFER",
+      "amount": 5674547.89,
+      "nameOrig": "C992223106",
+      "oldbalanceOrg": 5674547.89,
+      "newbalanceOrig": 5674547.89,
+      "nameDest": "C1366804249",
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0,
+      "isFraud": 1
+    },
+    {
+      "step": 212,
+      "day": 9,
+      "hour_of_day": 19,
+      "type": "TRANSFER",
+      "amount": 4953893.08,
+      "nameOrig": "C728984460",
+      "oldbalanceOrg": 4953893.08,
+      "newbalanceOrig": 4953893.08,
+      "nameDest": "C639921569",
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0,
+      "isFraud": 1
+    },
+    {
+      "step": 387,
+      "day": 17,
+      "hour_of_day": 2,
+      "type": "TRANSFER",
+      "amount": 4892193.09,
+      "nameOrig": "C908544136",
+      "oldbalanceOrg": 4892193.09,
+      "newbalanceOrig": 4892193.09,
+      "nameDest": "C891140444",
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0,
+      "isFraud": 1
+    },
+    {
+      "step": 554,
+      "day": 24,
+      "hour_of_day": 1,
+      "type": "TRANSFER",
+      "amount": 3576297.1,
+      "nameOrig": "C193696150",
+      "oldbalanceOrg": 3576297.1,
+      "newbalanceOrig": 3576297.1,
+      "nameDest": "C484597480",
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0,
+      "isFraud": 1
+    },
+    {
+      "step": 671,
+      "day": 28,
+      "hour_of_day": 22,
+      "type": "TRANSFER",
+      "amount": 3441041.46,
+      "nameOrig": "C917414431",
+      "oldbalanceOrg": 3441041.46,
+      "newbalanceOrig": 3441041.46,
+      "nameDest": "C1082139865",
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0,
+      "isFraud": 1
+    },
+    {
+      "step": 702,
+      "day": 30,
+      "hour_of_day": 5,
+      "type": "TRANSFER",
+      "amount": 3171085.59,
+      "nameOrig": "C1892216157",
+      "oldbalanceOrg": 3171085.59,
+      "newbalanceOrig": 3171085.59,
+      "nameDest": "C1308068787",
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0,
+      "isFraud": 1
+    },
+    {
+      "step": 617,
+      "day": 26,
+      "hour_of_day": 16,
+      "type": "TRANSFER",
+      "amount": 2542664.27,
+      "nameOrig": "C786455622",
+      "oldbalanceOrg": 2542664.27,
+      "newbalanceOrig": 2542664.27,
+      "nameDest": "C661958277",
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0,
+      "isFraud": 1
+    },
+    {
+      "step": 250,
+      "day": 11,
+      "hour_of_day": 9,
+      "type": "TRANSFER",
+      "amount": 1343002.08,
+      "nameOrig": "C1100582606",
+      "oldbalanceOrg": 1343002.08,
+      "newbalanceOrig": 1343002.08,
+      "nameDest": "C1147517658",
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0,
+      "isFraud": 1
+    },
+    {
+      "step": 279,
+      "day": 12,
+      "hour_of_day": 14,
+      "type": "TRANSFER",
+      "amount": 536624.41,
+      "nameOrig": "C1035541766",
+      "oldbalanceOrg": 536624.41,
+      "newbalanceOrig": 536624.41,
+      "nameDest": "C1100697970",
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0,
+      "isFraud": 1
+    },
+    {
+      "step": 646,
+      "day": 27,
+      "hour_of_day": 21,
+      "type": "TRANSFER",
+      "amount": 399045.08,
+      "nameOrig": "C724693370",
+      "oldbalanceOrg": 10399045.08,
+      "newbalanceOrig": 10399045.08,
+      "nameDest": "C1909486199",
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0,
+      "isFraud": 1
+    },
+    {
+      "step": 586,
+      "day": 25,
+      "hour_of_day": 9,
+      "type": "TRANSFER",
+      "amount": 353874.22,
+      "nameOrig": "C1684585475",
+      "oldbalanceOrg": 353874.22,
+      "newbalanceOrig": 353874.22,
+      "nameDest": "C1770418982",
+      "oldbalanceDest": 0.0,
+      "newbalanceDest": 0.0,
+      "isFraud": 1
+    }
+  ]
+}

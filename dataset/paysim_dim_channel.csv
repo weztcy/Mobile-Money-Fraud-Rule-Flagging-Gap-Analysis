@@ -1,0 +1,6 @@
+type,channel_group,fraud_eligible,sort_order
+TRANSFER,Transfer Antar-Akun,1,1
+CASH_OUT,Penarikan Tunai,1,2
+CASH_IN,Setoran Tunai,0,3
+PAYMENT,Pembayaran Merchant,0,4
+DEBIT,Transaksi Debit,0,5

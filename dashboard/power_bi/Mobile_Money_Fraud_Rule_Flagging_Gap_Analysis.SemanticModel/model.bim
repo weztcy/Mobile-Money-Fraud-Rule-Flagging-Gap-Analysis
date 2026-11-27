@@ -1,0 +1,644 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"fact_hourly_channel\",\"fact_fraud_cases\",\"dim_step\",\"dim_channel\",\"dim_amount_tier\"]"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ],
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "rel_hourly_step",
+        "fromColumn": "step",
+        "fromTable": "fact_hourly_channel",
+        "toColumn": "step",
+        "toTable": "dim_step"
+      },
+      {
+        "name": "rel_hourly_channel",
+        "fromColumn": "type",
+        "fromTable": "fact_hourly_channel",
+        "toColumn": "type",
+        "toTable": "dim_channel"
+      },
+      {
+        "name": "rel_hourly_tier",
+        "fromColumn": "amount_tier",
+        "fromTable": "fact_hourly_channel",
+        "toColumn": "amount_tier",
+        "toTable": "dim_amount_tier"
+      },
+      {
+        "name": "rel_fraud_step",
+        "fromColumn": "step",
+        "fromTable": "fact_fraud_cases",
+        "toColumn": "step",
+        "toTable": "dim_step"
+      },
+      {
+        "name": "rel_fraud_channel",
+        "fromColumn": "type",
+        "fromTable": "fact_fraud_cases",
+        "toColumn": "type",
+        "toTable": "dim_channel"
+      },
+      {
+        "name": "rel_fraud_tier",
+        "fromColumn": "amount_tier",
+        "fromTable": "fact_fraud_cases",
+        "toColumn": "amount_tier",
+        "toTable": "dim_amount_tier"
+      }
+    ],
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "fact_hourly_channel",
+        "columns": [
+          {
+            "name": "step",
+            "dataType": "int64",
+            "lineageTag": "4cc7a8d8-bcf7-4b79-a081-70645dd8a70b",
+            "sourceColumn": "step",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "type",
+            "dataType": "string",
+            "lineageTag": "41c83b73-ace7-4520-a796-c63ed6e321c4",
+            "sourceColumn": "type"
+          },
+          {
+            "name": "amount_tier",
+            "dataType": "string",
+            "lineageTag": "bcab998e-1157-451e-8b32-143d9503de86",
+            "sourceColumn": "amount_tier"
+          },
+          {
+            "name": "isFraud",
+            "dataType": "int64",
+            "lineageTag": "fa444c7e-6788-4e8f-869c-b112d4164700",
+            "sourceColumn": "isFraud",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "isFlaggedFraud",
+            "dataType": "int64",
+            "lineageTag": "d0ac6b7c-b0af-4c90-b0a5-63da82bcc029",
+            "sourceColumn": "isFlaggedFraud",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "tx_count",
+            "dataType": "int64",
+            "lineageTag": "faad0891-55dd-42a9-972e-37df26260e82",
+            "sourceColumn": "tx_count"
+          },
+          {
+            "name": "total_amount",
+            "dataType": "double",
+            "lineageTag": "6feb39c0-e288-4468-823a-4431ffe88cca",
+            "sourceColumn": "total_amount"
+          },
+          {
+            "name": "fraud_count",
+            "dataType": "int64",
+            "lineageTag": "f68906aa-247f-43ea-b4ef-5b772f510b0d",
+            "sourceColumn": "fraud_count"
+          },
+          {
+            "name": "fraud_amount",
+            "dataType": "double",
+            "lineageTag": "d95bf8ab-cfb4-473d-890c-21693dd28302",
+            "sourceColumn": "fraud_amount"
+          },
+          {
+            "name": "flagged_count",
+            "dataType": "int64",
+            "lineageTag": "83d809fc-51be-46ea-bcb7-d31159756e47",
+            "sourceColumn": "flagged_count"
+          },
+          {
+            "name": "flagged_amount",
+            "dataType": "double",
+            "lineageTag": "76e54961-424d-4db5-9604-8c2a05f55684",
+            "sourceColumn": "flagged_amount"
+          },
+          {
+            "name": "missed_fraud_count",
+            "dataType": "int64",
+            "lineageTag": "f5ea8460-15d9-4e1e-b662-222db45f39fd",
+            "sourceColumn": "missed_fraud_count"
+          },
+          {
+            "name": "missed_fraud_amount",
+            "dataType": "double",
+            "lineageTag": "71159985-a7eb-49b3-9623-fa6e45f31fcb",
+            "sourceColumn": "missed_fraud_amount"
+          },
+          {
+            "name": "account_drain_count",
+            "dataType": "int64",
+            "lineageTag": "d448aa6b-ce49-4815-ba08-bca35277d26b",
+            "sourceColumn": "account_drain_count"
+          },
+          {
+            "name": "fraud_drain_count",
+            "dataType": "int64",
+            "lineageTag": "d481d8b1-2ff7-4864-8df8-38515ab0da10",
+            "sourceColumn": "fraud_drain_count"
+          },
+          {
+            "name": "orig_zero_bal_count",
+            "dataType": "int64",
+            "lineageTag": "93133a21-4aef-4e47-be78-2bbbe43501ef",
+            "sourceColumn": "orig_zero_bal_count"
+          },
+          {
+            "name": "dest_zero_bal_count",
+            "dataType": "int64",
+            "lineageTag": "5999b3b8-4d2f-40c5-b61c-04c4485a3471",
+            "sourceColumn": "dest_zero_bal_count"
+          }
+        ],
+        "lineageTag": "4538327c-ea8b-499c-a8b1-f5c76894a906",
+        "measures": [
+          {
+            "name": "Total Transaksi",
+            "expression": "SUM(fact_hourly_channel[tx_count])",
+            "formatString": "#,##0",
+            "lineageTag": "4b677705-2084-4417-b412-b919bad62db0"
+          },
+          {
+            "name": "Total Volume Transaksi",
+            "expression": "SUM(fact_hourly_channel[total_amount])",
+            "formatString": "#,##0",
+            "lineageTag": "4515e1b5-6b84-4a50-9608-af961d34f332"
+          },
+          {
+            "name": "Total Kasus Fraud",
+            "expression": "SUM(fact_hourly_channel[fraud_count])",
+            "formatString": "#,##0",
+            "lineageTag": "ee164109-6603-41be-8e3d-558685b2e6e7"
+          },
+          {
+            "name": "Tingkat Fraud (%)",
+            "expression": "DIVIDE([Total Kasus Fraud], [Total Transaksi], 0)",
+            "formatString": "0.00%",
+            "lineageTag": "e45d053e-c1e6-4c64-a11a-41f6a7698c83"
+          },
+          {
+            "name": "Nilai Fraud",
+            "expression": "SUM(fact_hourly_channel[fraud_amount])",
+            "formatString": "#,##0",
+            "lineageTag": "9a7dbe23-362d-426e-937a-1e7ca7c5df61"
+          },
+          {
+            "name": "Nilai Fraud (Miliar)",
+            "expression": "DIVIDE(SUM(fact_hourly_channel[fraud_amount]), 1000000000, 0)",
+            "formatString": "#,##0.00\" M\"",
+            "lineageTag": "105c7a3e-f5a8-4ba6-8e38-8862318c5bb0"
+          },
+          {
+            "name": "Porsi Nilai Fraud (%)",
+            "expression": "DIVIDE([Nilai Fraud], [Total Volume Transaksi], 0)",
+            "formatString": "0.00%",
+            "lineageTag": "60bbe687-42ca-4186-bc4d-40b3644a0bd9"
+          },
+          {
+            "name": "Kasus Terdeteksi (Flagged)",
+            "expression": "SUM(fact_hourly_channel[flagged_count])",
+            "formatString": "#,##0",
+            "lineageTag": "953dc2a7-9fcd-46d3-936b-ed014664282e"
+          },
+          {
+            "name": "Recall Aturan Eksisting (%)",
+            "expression": "DIVIDE([Kasus Terdeteksi (Flagged)], [Total Kasus Fraud], 0)",
+            "formatString": "0.00%",
+            "lineageTag": "5e0114b0-2f1c-426a-a348-128650c783a3"
+          },
+          {
+            "name": "Fraud Lolos Deteksi",
+            "expression": "SUM(fact_hourly_channel[missed_fraud_count])",
+            "formatString": "#,##0",
+            "lineageTag": "9d595c11-858f-494a-8284-eaafd293a80b"
+          },
+          {
+            "name": "Rasio Fraud Lolos (%)",
+            "expression": "DIVIDE([Fraud Lolos Deteksi], [Total Kasus Fraud], 0)",
+            "formatString": "0.00%",
+            "lineageTag": "cbb4eab5-83a3-48db-9e46-1744097db548"
+          },
+          {
+            "name": "Nilai Fraud Lolos (Miliar)",
+            "expression": "DIVIDE(SUM(fact_hourly_channel[missed_fraud_amount]), 1000000000, 0)",
+            "formatString": "#,##0.00\" M\"",
+            "lineageTag": "f3bed794-97a5-43b0-95ee-730135c6fe62"
+          },
+          {
+            "name": "Nilai Fraud Terdeteksi (Miliar)",
+            "expression": "DIVIDE(SUM(fact_hourly_channel[flagged_amount]), 1000000000, 0)",
+            "formatString": "#,##0.00\" M\"",
+            "lineageTag": "c5a7288c-b22d-4c7f-b44a-66683eb5d664"
+          },
+          {
+            "name": "Kasus Fraud Drain Saldo",
+            "expression": "SUM(fact_hourly_channel[fraud_drain_count])",
+            "formatString": "#,##0",
+            "lineageTag": "d7765c73-a1b1-428a-8a2f-0e288e90c877"
+          },
+          {
+            "name": "Rasio Fraud Drain Saldo (%)",
+            "expression": "DIVIDE([Kasus Fraud Drain Saldo], [Total Kasus Fraud], 0)",
+            "formatString": "0.00%",
+            "lineageTag": "0257461a-a6d4-4fe9-8bf2-b44ebafef6bb"
+          },
+          {
+            "name": "Total Transaksi (Juta)",
+            "expression": "DIVIDE([Total Transaksi], 1000000, 0)",
+            "formatString": "#,##0.00\" Jt\"",
+            "lineageTag": "d323c3bd-c54e-4e6c-ad8a-cf5ac9967d28"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_hourly_channel_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"D:\\Business_Intelligence_Datasets\\03. Power BI\\13_paysim1\\dataset\\paysim_fact_hourly_channel.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{\"step\", Int64.Type}, {\"type\", type text}, {\"amount_tier\", type text}, {\"isFraud\", Int64.Type}, {\"isFlaggedFraud\", Int64.Type}, {\"tx_count\", Int64.Type}, {\"total_amount\", type number}, {\"fraud_count\", Int64.Type}, {\"fraud_amount\", type number}, {\"flagged_count\", Int64.Type}, {\"flagged_amount\", type number}, {\"missed_fraud_count\", Int64.Type}, {\"missed_fraud_amount\", type number}, {\"account_drain_count\", Int64.Type}, {\"fraud_drain_count\", Int64.Type}, {\"orig_zero_bal_count\", Int64.Type}, {\"dest_zero_bal_count\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    ChangedTypes"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "fact_fraud_cases",
+        "columns": [
+          {
+            "name": "step",
+            "dataType": "int64",
+            "lineageTag": "5a542bcf-fe7c-4a3a-b927-8137d1f0ca39",
+            "sourceColumn": "step",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "day",
+            "dataType": "int64",
+            "lineageTag": "3501a2ac-2ccc-4d44-8219-cde7fee9e481",
+            "sourceColumn": "day",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "hour_of_day",
+            "dataType": "int64",
+            "lineageTag": "f55494ef-ef95-4ea0-8a51-67e427b2b7b2",
+            "sourceColumn": "hour_of_day",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "time_period",
+            "dataType": "string",
+            "lineageTag": "b99574bb-14a3-4e8c-b278-19e528c49f3c",
+            "sourceColumn": "time_period"
+          },
+          {
+            "name": "type",
+            "dataType": "string",
+            "lineageTag": "965f50ad-b41d-4a96-a29f-253c6e3663e6",
+            "sourceColumn": "type"
+          },
+          {
+            "name": "amount",
+            "dataType": "double",
+            "formatString": "#,##0",
+            "lineageTag": "16b9bd29-cc50-40e0-bf11-275e3e1b6646",
+            "sourceColumn": "amount"
+          },
+          {
+            "name": "amount_tier",
+            "dataType": "string",
+            "lineageTag": "ee572b69-c325-4b1b-b1d0-7e8f8381fc70",
+            "sourceColumn": "amount_tier"
+          },
+          {
+            "name": "nameOrig",
+            "dataType": "string",
+            "lineageTag": "e6aee158-1611-4d91-bbb3-a816868c6d16",
+            "sourceColumn": "nameOrig"
+          },
+          {
+            "name": "oldbalanceOrg",
+            "dataType": "double",
+            "formatString": "#,##0",
+            "lineageTag": "8d2478d3-ab27-45ce-98cd-95910b8dd27c",
+            "sourceColumn": "oldbalanceOrg"
+          },
+          {
+            "name": "newbalanceOrig",
+            "dataType": "double",
+            "formatString": "#,##0",
+            "lineageTag": "c5e30ba2-379d-45e6-82aa-f83a28583c57",
+            "sourceColumn": "newbalanceOrig"
+          },
+          {
+            "name": "nameDest",
+            "dataType": "string",
+            "lineageTag": "a7f7cb9a-2412-44ae-877e-baf75347b6dc",
+            "sourceColumn": "nameDest"
+          },
+          {
+            "name": "oldbalanceDest",
+            "dataType": "double",
+            "lineageTag": "0430aa4c-fad8-4043-9092-390b21f9e750",
+            "sourceColumn": "oldbalanceDest"
+          },
+          {
+            "name": "newbalanceDest",
+            "dataType": "double",
+            "lineageTag": "bc419488-e20f-4cb2-ab6b-e54ef738754f",
+            "sourceColumn": "newbalanceDest"
+          },
+          {
+            "name": "orig_balance_error",
+            "dataType": "double",
+            "lineageTag": "b4c30622-5a82-4fa0-8b8d-f434ef2589ed",
+            "sourceColumn": "orig_balance_error"
+          },
+          {
+            "name": "dest_balance_error",
+            "dataType": "double",
+            "lineageTag": "1168cdbc-f174-4a96-87fc-a2acf1b98b86",
+            "sourceColumn": "dest_balance_error"
+          },
+          {
+            "name": "is_account_drain",
+            "dataType": "int64",
+            "lineageTag": "c2c7f966-3518-4456-8e2d-65c4e00dff7d",
+            "sourceColumn": "is_account_drain"
+          },
+          {
+            "name": "is_dest_zero_bal_tx",
+            "dataType": "int64",
+            "lineageTag": "4960456b-0307-4d35-a6eb-f73eebcd009f",
+            "sourceColumn": "is_dest_zero_bal_tx"
+          },
+          {
+            "name": "is_gt_200k",
+            "dataType": "int64",
+            "lineageTag": "c811a6e0-d0e8-4058-991c-8a694fb999e6",
+            "sourceColumn": "is_gt_200k"
+          },
+          {
+            "name": "is_10m_cap",
+            "dataType": "int64",
+            "lineageTag": "337139c3-0847-46da-bbf7-99b0e3c5ed2b",
+            "sourceColumn": "is_10m_cap"
+          },
+          {
+            "name": "isFraud",
+            "dataType": "int64",
+            "lineageTag": "e4be3e6f-9d2b-4dd1-a137-b97dde59018f",
+            "sourceColumn": "isFraud",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "isFlaggedFraud",
+            "dataType": "int64",
+            "lineageTag": "75b1aebd-21a8-4b87-a4df-51e241d9f477",
+            "sourceColumn": "isFlaggedFraud",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "detection_outcome",
+            "dataType": "string",
+            "lineageTag": "6c98e8e6-2ad1-436b-befb-b2065e5c1679",
+            "sourceColumn": "detection_outcome"
+          }
+        ],
+        "lineageTag": "5852a57b-feaf-4ec0-9507-35d73a8bbdfd",
+        "partitions": [
+          {
+            "name": "fact_fraud_cases_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"D:\\Business_Intelligence_Datasets\\03. Power BI\\13_paysim1\\dataset\\paysim_fact_fraud_cases.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{\"step\", Int64.Type}, {\"day\", Int64.Type}, {\"hour_of_day\", Int64.Type}, {\"time_period\", type text}, {\"type\", type text}, {\"amount\", type number}, {\"amount_tier\", type text}, {\"nameOrig\", type text}, {\"oldbalanceOrg\", type number}, {\"newbalanceOrig\", type number}, {\"nameDest\", type text}, {\"oldbalanceDest\", type number}, {\"newbalanceDest\", type number}, {\"orig_balance_error\", type number}, {\"dest_balance_error\", type number}, {\"is_account_drain\", Int64.Type}, {\"is_dest_zero_bal_tx\", Int64.Type}, {\"is_gt_200k\", Int64.Type}, {\"is_10m_cap\", Int64.Type}, {\"isFraud\", Int64.Type}, {\"isFlaggedFraud\", Int64.Type}, {\"detection_outcome\", type text}}, \"en-US\")",
+                "in",
+                "    ChangedTypes"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_step",
+        "columns": [
+          {
+            "name": "step",
+            "dataType": "int64",
+            "lineageTag": "a1595a7e-f7ab-4bab-8c4f-45231d1820b3",
+            "sourceColumn": "step",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "day",
+            "dataType": "int64",
+            "lineageTag": "91938c75-b5b0-4e73-92ab-e4216c889f93",
+            "sourceColumn": "day",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "day_label",
+            "dataType": "string",
+            "lineageTag": "e852dc8a-e5ab-4e24-8a42-be4b90ecc532",
+            "sortByColumn": "day",
+            "sourceColumn": "day_label"
+          },
+          {
+            "name": "hour_of_day",
+            "dataType": "int64",
+            "lineageTag": "651abdba-cca5-4b37-a7c8-cfb611be7378",
+            "sourceColumn": "hour_of_day",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "hour_label",
+            "dataType": "string",
+            "lineageTag": "186acfa2-63bf-4ceb-99e4-a379e2fde159",
+            "sortByColumn": "hour_of_day",
+            "sourceColumn": "hour_label"
+          },
+          {
+            "name": "time_period",
+            "dataType": "string",
+            "lineageTag": "0f33b040-389c-48ad-ac6a-642278ccb250",
+            "sourceColumn": "time_period"
+          },
+          {
+            "name": "week_num",
+            "dataType": "int64",
+            "lineageTag": "6dc8e55b-1204-4697-87e7-e21fa136f238",
+            "sourceColumn": "week_num",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "week_label",
+            "dataType": "string",
+            "lineageTag": "d53a0f19-bc5e-43b6-b6f8-10cbe3b516a5",
+            "sortByColumn": "week_num",
+            "sourceColumn": "week_label"
+          },
+          {
+            "name": "is_off_peak",
+            "dataType": "int64",
+            "lineageTag": "97ca7e60-2a78-45a3-881f-51dd24d26dae",
+            "sourceColumn": "is_off_peak",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "b72656cd-e12b-492d-a661-a183ade8b982",
+        "partitions": [
+          {
+            "name": "dim_step_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"D:\\Business_Intelligence_Datasets\\03. Power BI\\13_paysim1\\dataset\\paysim_dim_step.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{\"step\", Int64.Type}, {\"day\", Int64.Type}, {\"day_label\", type text}, {\"hour_of_day\", Int64.Type}, {\"hour_label\", type text}, {\"time_period\", type text}, {\"week_num\", Int64.Type}, {\"week_label\", type text}, {\"is_off_peak\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    ChangedTypes"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_channel",
+        "columns": [
+          {
+            "name": "type",
+            "dataType": "string",
+            "lineageTag": "6fb1d679-c577-4d8f-9781-14f098928aea",
+            "sortByColumn": "sort_order",
+            "sourceColumn": "type"
+          },
+          {
+            "name": "channel_group",
+            "dataType": "string",
+            "lineageTag": "34d891ba-971c-4eda-bbc6-f61c689fb5e7",
+            "sortByColumn": "sort_order",
+            "sourceColumn": "channel_group"
+          },
+          {
+            "name": "fraud_eligible",
+            "dataType": "int64",
+            "lineageTag": "2397109e-07dd-4e84-9e57-fe6acde2adf4",
+            "sourceColumn": "fraud_eligible",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "sort_order",
+            "dataType": "int64",
+            "lineageTag": "b1fcab07-36ef-40ce-a2bc-4b10e3a05f7f",
+            "sourceColumn": "sort_order",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "ca0412a8-295b-4105-8041-5c88dab4db1c",
+        "partitions": [
+          {
+            "name": "dim_channel_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"D:\\Business_Intelligence_Datasets\\03. Power BI\\13_paysim1\\dataset\\paysim_dim_channel.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{\"type\", type text}, {\"channel_group\", type text}, {\"fraud_eligible\", Int64.Type}, {\"sort_order\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    ChangedTypes"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_amount_tier",
+        "columns": [
+          {
+            "name": "amount_tier",
+            "dataType": "string",
+            "lineageTag": "115042a6-9d0e-4435-b19d-4f1d9471687e",
+            "sortByColumn": "sort_order",
+            "sourceColumn": "amount_tier"
+          },
+          {
+            "name": "tier_short",
+            "dataType": "string",
+            "lineageTag": "68def1ab-f8b0-4d7d-970a-8df079ba8706",
+            "sortByColumn": "sort_order",
+            "sourceColumn": "tier_short"
+          },
+          {
+            "name": "above_200k",
+            "dataType": "int64",
+            "lineageTag": "9ee0bbad-7b84-4aec-8f47-7c3aa52f3058",
+            "sourceColumn": "above_200k",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "sort_order",
+            "dataType": "int64",
+            "lineageTag": "91c70155-73b0-4367-913c-2d7780c94d5b",
+            "sourceColumn": "sort_order",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "bd79cb57-c3d7-4aa4-a15c-d69aed0cbdf2",
+        "partitions": [
+          {
+            "name": "dim_amount_tier_partition",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"D:\\Business_Intelligence_Datasets\\03. Power BI\\13_paysim1\\dataset\\paysim_dim_amount_tier.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{\"amount_tier\", type text}, {\"tier_short\", type text}, {\"above_200k\", Int64.Type}, {\"sort_order\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    ChangedTypes"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

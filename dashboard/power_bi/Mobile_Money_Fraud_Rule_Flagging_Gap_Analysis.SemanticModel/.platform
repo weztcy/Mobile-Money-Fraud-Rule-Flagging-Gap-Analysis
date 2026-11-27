@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Mobile_Money_Fraud_Rule_Flagging_Gap_Analysis"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c86b1100-f890-4720-8c90-b893cde0a6b1"
+  }
+}

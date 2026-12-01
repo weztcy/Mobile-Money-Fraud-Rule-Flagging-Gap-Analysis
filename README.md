@@ -47,7 +47,7 @@ The primary source is the PaySim synthetic mobile money transaction log containi
 
 | Category | Technology | Purpose |
 |---|---|---|
-| Programming Language | Python | Automated profiling, cleaning, feature engineering, statistical testing, and PBIP generation |
+| Programming Language | Python | Automated profiling, cleaning, feature engineering, and statistical testing |
 | Data Processing | Pandas, NumPy, PyArrow | Vectorized ingestion of 6.36M records, balance reconciliation, Parquet serialization, and Star Schema export |
 | Statistical Analysis | SciPy | Non-parametric Mann-Whitney U tests, Chi-Square independence tests, and Pearson correlations |
 | BI & Semantic Modeling | Microsoft Power BI Desktop, DAX, Power Query M | Native `.pbip` semantic model (`model.bim`) with 6 active relationships and 16 DAX measures |
@@ -160,14 +160,14 @@ flowchart TD
     C --> D["paysim_cleaned_enriched.parquet (6.36M rows)"]
     C --> E["analysis_results.json (Tests & Rule Scenarios)"]
     C --> F["Star Schema CSVs (fact_hourly_channel, fact_fraud_cases, 3 dims)"]
-    F --> G["generate_pbip.py -> Power BI .pbip (model.bim + PBIR)"]
+    F --> G["Power BI .pbip (model.bim + PBIR)"]
     G --> H["Power BI Dark-Mode Executive Dashboard (1920x1080)"]
 ```
 
 1. **Ingestion & Profiling:** [01_profile_data.py](script/01_profile_data.py) reads the raw CSV with explicit memory-typed columns and exports [profile_summary.json](script/profile_summary.json).
 2. **Feature Engineering & Testing:** [02_clean_transform_analyze.py](script/02_clean_transform_analyze.py) computes balance errors, drain indicators, amount tiers, statistical hypothesis tests, and rule scenario benchmarks into [analysis_results.json](script/analysis_results.json).
 3. **Star Schema Materialization:** The same script outputs five reconciled CSVs (`fact_hourly_channel`, `fact_fraud_cases`, `dim_step`, `dim_channel`, `dim_amount_tier`) into `dataset/`.
-4. **Semantic Model & PBIR Generation:** [generate_pbip.py](dashboard/power_bi/generate_pbip.py) programmatically constructs the Power BI `.pbip` project, Power Query M expressions, 6 active relationships, 16 DAX measures, and dark-mode PBIR visual definitions.
+4. **Semantic Model & PBIR Dashboard:** [Mobile_Money_Fraud_Rule_Flagging_Gap_Analysis.pbip](dashboard/power_bi/Mobile_Money_Fraud_Rule_Flagging_Gap_Analysis.pbip) connects to the Star Schema CSVs using Power Query M expressions, 6 active relationships, 16 DAX measures in [model.bim](dashboard/power_bi/Mobile_Money_Fraud_Rule_Flagging_Gap_Analysis.SemanticModel/model.bim), and dark-mode PBIR visual definitions.
 
 ## Dashboard
 
@@ -192,7 +192,6 @@ Designed on a `1920 x 1080` (`16:9`) canvas using the custom dark theme ([theme_
 
 **Deliverable & Access Links:**
 - **Power BI Project Entry Point:** [Mobile_Money_Fraud_Rule_Flagging_Gap_Analysis.pbip](dashboard/power_bi/Mobile_Money_Fraud_Rule_Flagging_Gap_Analysis.pbip)
-- **PBIP Programmatic Generator:** [generate_pbip.py](dashboard/power_bi/generate_pbip.py)
 - **Tabular Semantic Model:** [model.bim](dashboard/power_bi/Mobile_Money_Fraud_Rule_Flagging_Gap_Analysis.SemanticModel/model.bim)
 - **Dark-Mode Executive Theme:** [theme_dark_executive.json](dashboard/power_bi/theme_dark_executive.json)
 
@@ -339,11 +338,7 @@ The Star Schema CSVs and pre-computed JSON summaries are committed in the reposi
    python script/01_profile_data.py
    python script/02_clean_transform_analyze.py
    ```
-3. **Regenerate the native Power BI Project (`.pbip`) if modifying Star Schema tables or visuals:**
-   ```bash
-   python dashboard/power_bi/generate_pbip.py
-   ```
-4. **Open and refresh the interactive dashboard:**
+3. **Open and refresh the interactive dashboard:**
    Open [Mobile_Money_Fraud_Rule_Flagging_Gap_Analysis.pbip](dashboard/power_bi/Mobile_Money_Fraud_Rule_Flagging_Gap_Analysis.pbip) in **Microsoft Power BI Desktop** (`2.160.1151.0` or newer) and click **Refresh** to reload the Star Schema CSVs from `dataset/`.
 
 ## Contributing

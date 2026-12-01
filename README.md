@@ -73,7 +73,7 @@ The analysis follows a structured 10-stage analytical lifecycle documented acros
 
 ## Data Cleaning
 
-Data cleaning followed a strictly non-destructive strategy implemented in [02_clean_transform_analyze.py](script/02_clean_transform_analyze.py). Profiling via [01_profile_data.py](script/01_profile_data.py) confirmed 100% schema completeness with zero missing values, zero exact or key duplicates, zero negative monetary values, and zero self-transfers (`nameOrig == nameDest`), meaning no rows were deleted or winsorized.
+Data cleaning followed a strictly non-destructive strategy implemented in [02_clean_transform_analyze.py](scripts/02_clean_transform_analyze.py). Profiling via [01_profile_data.py](scripts/01_profile_data.py) confirmed 100% schema completeness with zero missing values, zero exact or key duplicates, zero negative monetary values, and zero self-transfers (`nameOrig == nameDest`), meaning no rows were deleted or winsorized.
 
 | Issue ID | Identified Condition | Affected Rows | Cleaning & Preservation Action |
 |---|---|---|---|
@@ -107,7 +107,7 @@ To support both statistical modeling in Python and sub-second VertiPaq responsiv
 
 ## Statistical Analysis
 
-Formal non-parametric and categorical tests were executed in [02_clean_transform_analyze.py](script/02_clean_transform_analyze.py) (stored in [analysis_results.json](script/analysis_results.json)) because transaction amounts exhibit extreme right skewness (skewed by high-value transfers up to 92.45M). In addition, five empirical rule scenarios were benchmarked across the full 6,362,620-transaction population.
+Formal non-parametric and categorical tests were executed in [02_clean_transform_analyze.py](scripts/02_clean_transform_analyze.py) (stored in [analysis_results.json](scripts/analysis_results.json)) because transaction amounts exhibit extreme right skewness (skewed by high-value transfers up to 92.45M). In addition, five empirical rule scenarios were benchmarked across the full 6,362,620-transaction population.
 
 | Test / Benchmark | Comparison / Rule Condition | Statistic / Metric | Result |
 |---|---|---|---|
@@ -120,7 +120,7 @@ Formal non-parametric and categorical tests were executed in [02_clean_transform
 | `Exact Full-Balance Drain` | `TRANSFER`/`CASH_OUT` where `oldbalanceOrg == amount` and `newbalanceOrig == 0` | `8,008 TP`, `0 FP`, `205 FN` | `100.0%` simulated precision, `97.50%` recall (`87.48%` value) |
 
 ```python
-# Empirical rule scenario evaluation from script/02_clean_transform_analyze.py
+# Empirical rule scenario evaluation from scripts/02_clean_transform_analyze.py
 exact_full_drain = (
     (df["type"].isin(["TRANSFER", "CASH_OUT"]))
     & (df["oldbalanceOrg"] > 0)
@@ -164,8 +164,8 @@ flowchart TD
     G --> H["Power BI Dark-Mode Executive Dashboard (1920x1080)"]
 ```
 
-1. **Ingestion & Profiling:** [01_profile_data.py](script/01_profile_data.py) reads the raw CSV with explicit memory-typed columns and exports [profile_summary.json](script/profile_summary.json).
-2. **Feature Engineering & Testing:** [02_clean_transform_analyze.py](script/02_clean_transform_analyze.py) computes balance errors, drain indicators, amount tiers, statistical hypothesis tests, and rule scenario benchmarks into [analysis_results.json](script/analysis_results.json).
+1. **Ingestion & Profiling:** [01_profile_data.py](scripts/01_profile_data.py) reads the raw CSV with explicit memory-typed columns and exports [profile_summary.json](scripts/profile_summary.json).
+2. **Feature Engineering & Testing:** [02_clean_transform_analyze.py](scripts/02_clean_transform_analyze.py) computes balance errors, drain indicators, amount tiers, statistical hypothesis tests, and rule scenario benchmarks into [analysis_results.json](scripts/analysis_results.json).
 3. **Star Schema Materialization:** The same script outputs five reconciled CSVs (`fact_hourly_channel`, `fact_fraud_cases`, `dim_step`, `dim_channel`, `dim_amount_tier`) into `dataset/`.
 4. **Semantic Model & PBIR Dashboard:** [Mobile_Money_Fraud_Rule_Flagging_Gap_Analysis.pbip](dashboard/power_bi/Mobile_Money_Fraud_Rule_Flagging_Gap_Analysis.pbip) connects to the Star Schema CSVs using Power Query M expressions, 6 active relationships, 16 DAX measures in [model.bim](dashboard/power_bi/Mobile_Money_Fraud_Rule_Flagging_Gap_Analysis.SemanticModel/model.bim), and dark-mode PBIR visual definitions.
 
@@ -324,7 +324,7 @@ An executive 15-slide presentation deck was created to communicate the audit fin
 
 ## Reproducibility & Execution
 
-The Star Schema CSVs and pre-computed JSON summaries are committed in the repository so the Power BI dashboard can be opened and inspected immediately. To re-run the full Python profiling, feature engineering, and statistical pipeline from scratch, place the original PaySim log (`PS_20174392719_1491204439457_log.csv`, excluded from Git due to its 470.67 MB size) inside `dataset/`. Note that [01_profile_data.py](script/01_profile_data.py) and [02_clean_transform_analyze.py](script/02_clean_transform_analyze.py) reside in `script/` while internally writing JSON outputs to `scripts/` relative to the repository root, so ensure `scripts/` exists if executing them directly.
+The Star Schema CSVs and pre-computed JSON summaries are committed in the repository so the Power BI dashboard can be opened and inspected immediately. To re-run the full Python profiling, feature engineering, and statistical pipeline from scratch, place the original PaySim log (`PS_20174392719_1491204439457_log.csv`, excluded from Git due to its 470.67 MB size) inside `dataset/`. Note that [01_profile_data.py](scripts/01_profile_data.py) and [02_clean_transform_analyze.py](scripts/02_clean_transform_analyze.py) reside in `scripts/` while internally writing JSON outputs to `scripts/` relative to the repository root, so ensure `scripts/` exists if executing them directly.
 
 1. **Create a Python virtual environment and install dependencies:**
    ```bash
@@ -335,8 +335,8 @@ The Star Schema CSVs and pre-computed JSON summaries are committed in the reposi
 2. **Run data profiling and analytical feature engineering (requires raw CSV in `dataset/`):**
    ```bash
    mkdir scripts
-   python script/01_profile_data.py
-   python script/02_clean_transform_analyze.py
+   python scripts/01_profile_data.py
+   python scripts/02_clean_transform_analyze.py
    ```
 3. **Open and refresh the interactive dashboard:**
    Open [Mobile_Money_Fraud_Rule_Flagging_Gap_Analysis.pbip](dashboard/power_bi/Mobile_Money_Fraud_Rule_Flagging_Gap_Analysis.pbip) in **Microsoft Power BI Desktop** (`2.160.1151.0` or newer) and click **Refresh** to reload the Star Schema CSVs from `dataset/`.
